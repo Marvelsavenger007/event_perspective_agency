@@ -128,7 +128,7 @@ export default function Team() {
             <h2 className="font-display text-2xl font-bold text-[#4a74b3] dark:text-slate-200 border-b border-surface-border dark:border-gold/20 pb-4 mb-10">
               Our Space
             </h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 grid-rows-2 gap-2 h-[480px] md:h-[520px]">
+            <div className="grid grid-cols-2 md:grid-cols-4 grid-rows-3 gap-2 h-[480px] md:h-[520px]">
               {officeSpaces.map((space, i) => (
                 <div
                   key={i}

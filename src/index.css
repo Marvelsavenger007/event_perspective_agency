@@ -26,12 +26,6 @@
     color: #4a74b3;
   }
 
-  /* .eyebrow::before {
-    content: '';
-    @apply block w-8 h-px flex-shrink-0;
-    background-color: #4a74b3;
-  } */
-
   /* ── Section Title ── */
   .section-title {
     @apply font-display text-3xl md:text-4xl lg:text-5xl font-black leading-tight text-navy-900 dark:text-white;
@@ -98,8 +92,6 @@
   }
 
 
-
-
 /* ── Portfolio Item ── */
 .portfolio-item {
   @apply relative overflow-hidden rounded-xl bg-navy-800 flex flex-col;
@@ -164,7 +156,7 @@
   /* ── Contact Input ── */
   .form-input {
     @apply w-full bg-surface-tertiary dark:bg-navy-800/60 border border-surface-border dark:border-white/10
-           text-navy-900 dark:text-slate-100 placeholder-navy-400 dark:placeholder-navy-500
+           text-navy-900 dark:text-slate-100 placeholder-navy-400 dark:placeholder-white/20
            px-4 py-3.5 text-sm outline-none transition-all duration-200;
   }
 
@@ -188,7 +180,7 @@
   }
 }
 
-/* Portfolio mobile always-show overlay */
+    /* Portfolio mobile always-show overlay */
 @media (max-width: 768px) {
   .portfolio-item img {
     filter: brightness(1) saturate(0.5) !important;

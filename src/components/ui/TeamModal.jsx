@@ -61,19 +61,22 @@ export default function TeamModal({ member, onClose }) {
               </p>
             </div>
           ))}
-              <div className="flex flex-row justify-center items-center">
-                {member.socials.map(({ icon: Icon, url }, index) => (
-                  <a
-                    key={index}
-                    href={url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="transition hover:text-gold"
-                  >
-                    <Icon size={22} />
-                  </a>
-                ))}
-              </div>
+          <div className="flex flex-row justify-center items-center gap-4">
+            {(member.socials || []).map(({ icon: Icon, url }, index) => (
+              Icon && url ? (
+                <a
+                  key={index}
+                  href={url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition hover:text-gold"
+                  aria-label="Social media profile"
+                >
+                  <Icon size={22} />
+                </a>
+              ) : null
+            ))}
+          </div>
         </div>
       </div>
     </div>

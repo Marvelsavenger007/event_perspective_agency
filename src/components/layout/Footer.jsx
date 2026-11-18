@@ -92,13 +92,13 @@ export default function Footer() {
             </h4>
             <ul className="space-y-3">
               <li className="text-sm text-navy-500 dark:text-white">
-                1 Asenuga Street, Ikeja
+                1, Asenuga Street, Ikeja
               </li>
               <li className="text-sm text-navy-500 dark:text-white">
                 +234 915 264 2452
               </li>
               <li className="text-sm text-navy-500 dark:text-white">
-                info@eventsperspectve.com
+                info@eventsperspective.com
               </li>
               <li>
                 <a

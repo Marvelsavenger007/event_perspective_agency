@@ -290,14 +290,12 @@ export default function EventDetail() {
             {event.emoji}
           </div>
         )}
-
         <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 w-full pb-20">
           <NavLink to="/events"
             className="inline-flex items-center gap-2 mb-12 text-[0.7rem] tracking-[0.15em]
                        uppercase font-semibold text-white/40 hover:text-gold transition-colors duration-200">
             <ArrowLeft size={14} /> Back to Events
           </NavLink>
-
           <div className="flex items-center gap-3 mb-6">
             <div className="flex items-center gap-2 bg-gold/10 border border-gold/30 px-4 py-2 backdrop-blur-sm">
               <Star size={12} className="text-gold fill-gold" />
@@ -305,15 +303,12 @@ export default function EventDetail() {
               <Star size={12} className="text-gold fill-gold" />
             </div>
           </div>
-
-          <h1 className="font-display font-black text-white leading-[1.02] mb-6
-                         text-4xl sm:text-5xl md:text-6xl xl:text-7xl max-w-4xl">
+          <h1 className="font-display font-black text-white leading-[1.02] mb-6 text-4xl sm:text-5xl md:text-6xl xl:text-7xl max-w-4xl">
             {event.headline}{" "}
             {event.headlineAccent && (
               <em className="text-gold not-italic block">{event.headlineAccent}</em>
             )}
           </h1>
-
           {highlight && (
             <div className="bg-gold/10 border border-gold/25 backdrop-blur-sm px-6 py-4 inline-block mb-7 max-w-2xl">
               <p className="text-[0.62rem] tracking-[0.3em] uppercase text-gold/70 font-semibold mb-1.5">
@@ -322,11 +317,9 @@ export default function EventDetail() {
               <p className="font-display text-lg md:text-xl font-bold text-white leading-snug">{highlight.title}</p>
             </div>
           )}
-
           <p className="text-base md:text-lg text-white/55 leading-relaxed max-w-xl">{event.intro}</p>
         </div>
       </section>
-
       {/* ── Stats ── */}
       {stats?.length > 0 && (
         <div className="bg-navy-950 border-b border-gold/10">
@@ -337,7 +330,6 @@ export default function EventDetail() {
           </div>
         </div>
       )}
-
       {/* ── Story ── */}
       {story && (
         <section className="py-20 px-6 md:px-12 bg-surface dark:bg-navy-900">
@@ -350,7 +342,6 @@ export default function EventDetail() {
                   {story.paragraphs.map((p, i) => <p key={i}><RichText text={p} /></p>)}
                 </div>
               </div>
-
               {featureCard && (
                 <div className="lg:sticky lg:top-28">
                   <div className="bg-gradient-to-br from-navy-900 to-navy-950 border border-gold/20 p-8 relative overflow-hidden">
@@ -390,7 +381,6 @@ export default function EventDetail() {
           </div>
         </section>
       )}
-
       {/* ── Photos ── */}
       {images.length > 0 && (
         <section className="py-20 px-6 md:px-12 bg-surface-secondary dark:bg-navy-800">
@@ -404,7 +394,6 @@ export default function EventDetail() {
           </div>
         </section>
       )}
-
       {/* ── Videos ── */}
       {videos.length > 0 && (
         <section className="py-20 px-6 md:px-12 bg-surface dark:bg-navy-900">
@@ -418,7 +407,6 @@ export default function EventDetail() {
           </div>
         </section>
       )}
-
       {/* ── Reactions ── */}
       {reactions?.length > 0 && (
         <section className="py-20 px-6 md:px-12 bg-surface-secondary dark:bg-navy-800">
@@ -431,7 +419,6 @@ export default function EventDetail() {
           </div>
         </section>
       )}
-
       {/* ── Pull quote ── */}
       {quote && (
         <section className="py-24 px-6 md:px-12 bg-navy-950 relative overflow-hidden">

@@ -2,9 +2,9 @@ import { NavLink } from "react-router-dom";
 import PageHero from "../components/ui/PageHero";
 import epa from "../images/epabackground1.jpeg";
 import {
-  FaGlobe,
+  FaEye,
   FaBullseye,
-  FaHeart,
+  FaHandshake,
   FaLocationDot,
   FaBuilding,
   FaBullhorn,
@@ -25,12 +25,12 @@ const snapshot = [
   { label: "Casual Staff", value: "40", note: "On-ground activation support" },
 ];
 
-const bankingPartners = ["First Bank", "GT Bank", "FCMB", "Stanbic IBTC"];
+const bankingPartners = ["First Bank", "Zenith Bank", "FCMB", "Stanbic IBTC"];
 
 /* ── Vision / Mission / Values ── */
 const pillars = [
   {
-    icon: <FaGlobe />,
+    icon: <FaEye />,
     title: "Our Vision",
     desc: "To form more strategic partnerships within the brands and products industry, offering a wider experiential marketing and strategic branding element into the overall mix.",
   },
@@ -40,7 +40,7 @@ const pillars = [
     desc: "In today's highly competitive market, brands need to reach out strongly and connect with their target markets. We integrate fun, excitement, competitive spirit, and good sportsmanship into every campaign to keep our clients globally relevant.",
   },
   {
-    icon: <FaHeart />,
+    icon: <FaHandshake />,
     title: "Our Values",
     desc: "Integrity, Honesty, Respect, and Humility guide every relationship we build and every activation we deliver — for our clients, our partners, and our people.",
   },
@@ -78,13 +78,13 @@ const footprint = [
 
 /* ── Our Promises ── */
 const promises = [
-  "Accurate pre-project planning",
-  "Comprehensive project design",
-  "Efficient project personnel",
-  "Accurate project execution",
-  "Accurate project data",
-  "Comprehensive Microsoft Office, audio-visual & still photograph reporting",
-  "Pocket-friendly budgeting",
+  "Accurate Pre-Project Planning",
+  "Comprehensive Project Design",
+  "Efficient Project Personnel",
+  "Accurate Project Execution",
+  "Accurate Project Data",
+  "Comprehensive Microsoft Office, Audio-Visual & Still Photograph Reporting",
+  "Pocket-Friendly Budgeting",
 ];
 
 export default function About() {
@@ -114,7 +114,7 @@ export default function About() {
             <h2 className="section-title mb-  6">
               Local Roots, National Reach
             </h2>
-            <p className="text-navy-500 dark:text-dark-muted leading-relaxed text-base mb-10">
+            <p className="text-navy-500 dark:text-dark-muted leading-relaxed text-base mt-3 mb-10">
               By leveraging cutting-edge technology and creative strategies,
               we ensure our clients stand out in a competitive market and
               continually seek new ways to engage and inspire consumers.
@@ -263,7 +263,7 @@ export default function About() {
       <section className="py-24 px-6 md:px-12 bg-surface dark:bg-navy-900">
         <div className="max-w-7xl mx-auto">
           <div className="eyebrow">Nationwide Reach</div>
-          <h2 className="section-title mb-14">Our Footprint</h2>
+          <h2 className="section-title mb-14">Our Footprints</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-surface-border dark:bg-dark-border">
             {footprint.map((f) => (
               <div

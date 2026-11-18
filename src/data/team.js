@@ -1,8 +1,7 @@
 import shola from "../images/teamop/shola.jpg";
-import epa from "../images/epa.jpg";
-import joy from "../images/teamop/joy.webp";
 import muna from "../images/teamop/muna.webp";
 import omotayo from "../images/teamop/omotayo.jpeg";
+import confidence from "../images/teamop/confidence.jpeg";
 import bayo from "../images/teamop/bayo.jpeg";
 import deji from "../images/teamop/deji.webp";
 import fadekemi from "../images/teamop/fadekemi.png";
@@ -14,7 +13,6 @@ import idris from "../images/teamop/idris.jpeg";
 import space1 from "../images/teamop/space1.jpeg";
 import teamspace1 from "../images/teamop/teamspace1.jpg";
 import teamspace2 from "../images/teamop/teamspace2.jpg";
-import space3 from "../images/teamop/space3.jpeg";
 import space4 from "../images/teamop/space4.png";
 import office from "../images/teamop/office.png";
 import tohrea from "../images/teamop/tohrea.jpeg";
@@ -79,12 +77,12 @@ export const hods = [
     drive: "Emmanuel is driven by the pursuit of strategic excellence, measurable results, and sustainable business growth. He is motivated by the opportunity to develop effective strategies, build strong partnerships, and transform ideas into well-executed campaigns that create lasting value for brands and their audiences.",
     zeal: "Emmanuel is passionate about developing strategic marketing solutions that create meaningful impact and deliver measurable business results. His enthusiasm for strategy, communication, and project execution drives him to transform complex objectives into clear, actionable plans.",
     determination: "Emmanuel is determined to achieve excellence through disciplined planning, effective execution, and continuous improvement. With extensive e managing complex projects, campaigns, media relationships, and cross-functional teams, he remains focused on delivering results that advance both client and organizational objectives.",
-    socials: [
-      {
-        icon: FaLinkedin,
-        url: "https://www.linkedin.com/in/kanbi-owolabi-447a3846/",
-      },
-    ],
+    // socials: [
+    //   {
+    //     icon: FaLinkedin,
+    //     url: "https://www.linkedin.com/in/kanbi-owolabi-447a3846/",
+    //   },
+    // ],
   },
   {
     id: "hod-4",
@@ -104,8 +102,8 @@ export const hods = [
   },
   {
     id: "hod-5",
-    name: " Omotayo Afolabi",
-    role: " Head of Accounting/Admin",
+    name: "Omotayo Afolabi",
+    role: "Head of Accounting/Admin",
     image: omotayo,
     tagline: "Everyday Holds it’s own opportunity find it",
     drive: "She is driven by the desire to create financial stability, operational excellence, and lasting organizational value through disciplined leadership, continuous improvement, and impactful results.",
@@ -162,12 +160,12 @@ export const admin = [
     drive: "Victoria is driven by a commitment to financial accuracy, accountability, and organizational efficiency. She takes pride in ensuring that financial processes are well-managed, reliable, and aligned with the organization’s goals.",
     zeal: "She brings a positive and dedicated approach to her responsibilities, with a willingness to learn, improve, and contribute meaningfully to the team. Her enthusiasm for her work is reflected in her attention to detail and commitment to maintaining high professional standards.",
     determination: "Victoria is determined to consistently deliver accurate and timely results while maintaining integrity and professionalism. She approaches challenges with focus and resilience, always seeking effective solutions and opportunities for continuous improvement",
-    socials: [
-      {
-        icon: FaLinkedin,
-        url: "https://www.linkedin.com/in/kanbi-owolabi-447a3846/",
-      },
-    ],
+    // socials: [
+    //   {
+    //     icon: FaLinkedin,
+    //     url: "https://www.linkedin.com/in/kanbi-owolabi-447a3846/",
+    //   },
+    // ],
   },
   {
     id: "tm-2",
@@ -178,12 +176,12 @@ export const admin = [
     drive: "Growth, excellence and the desire to make a meaningful impact",
     zeal: "To keep learning, improving, and giving my best in everything i do.",
     determination: "To overcome challenges, achieve my goals and never give up until i get the desired result.",
-    socials: [
-      {
-        icon: FaLinkedin,
-        url: "https://www.linkedin.com/in/kanbi-owolabi-447a3846/",
-      },
-    ],
+    // socials: [
+    //   {
+    //     icon: FaLinkedin,
+    //     url: "https://www.linkedin.com/in/kanbi-owolabi-447a3846/",
+    //   },
+    // ],
   },
 ];
 
@@ -213,12 +211,12 @@ export const clientServices = [
     drive: "Driven by the commitment to understand client needs, deliver exceptional service, and build relationships that create lasting value.",
     zeal: "Passionate about creating positive client es through effective communication, collaboration, and a genuine commitment to meeting client expectations.",
     determination: "Determined to ensure every client interaction is handled with professionalism, attention to detail, and a solutions-focused approach from engagement to delivery.",
-    socials: [
-      {
-        icon: FaLinkedin,
-        url: "https://www.linkedin.com/in/toyosi-odutola-2ba999284",
-      },
-    ],
+    // socials: [
+    //   {
+    //     icon: FaLinkedin,
+    //     url: "https://www.linkedin.com/in/toyosi-odutola-2ba999284",
+    //   },
+    // ],
   },
 ];
 
@@ -232,28 +230,28 @@ export const operations = [
     drive: "Bayo manages all technical infrastructure across events. He trained in London and returned to Nigeria with a mission to raise technical standards in Nigerian events.",
     zeal: "He built the agency's in-house broadcast studio and has trained 6 junior engineers who now lead technical delivery on independent events.",
     determination: "Bayo once reconfigured an entire AV rig during a 30-minute interval to adapt to an unexpected venue change — completing the event flawlessly.",
-    socials: [
-      {
-        icon: FaLinkedin,
-        url: "https://www.linkedin.com/in/kanbi-owolabi-447a3846/",
-      },
-    ],
+    // socials: [
+    //   {
+    //     icon: FaLinkedin,
+    //     url: "https://www.linkedin.com/in/kanbi-owolabi-447a3846/",
+    //   },
+    // ],
   },
   {
     id: "tm-2",
     name: "Elaiho Adesuwa Confidence",
     role: "Operations Officer",
-    image: null,
+    image: confidence,
     tagline: "Every event is a film, and every guest is the audience.",
     drive: "Confidence is driven by the desire to turn challenges into results, bring structure where there is chaos,  and leave every task, team and environment better than she found it",
     zeal: "Confidence zeal is to keep growing, keep pushing and keep becoming better, never settling for ordinary when she knows she is capable of extraordinary.",
     determination: "Confidence may face obstacles, but she refuses to let them define her outcome. she keeps pushing until the job is done and the goal is achieved.",
-    socials: [
-      {
-        icon: FaLinkedin,
-        url: "https://www.linkedin.com/in/kanbi-owolabi-447a3846/",
-      },
-    ],
+    // socials: [
+    //   {
+    //     icon: FaLinkedin,
+    //     url: "https://www.linkedin.com/in/kanbi-owolabi-447a3846/",
+    //   },
+    // ],
   },
   {
     id: "tm-3",
@@ -280,12 +278,12 @@ export const operations = [
     drive: "Designing memorable visual es that significantly boost brand recognition and customer engagement.",
     zeal: "Akinola brings a passionate, results-driven approach to visual storytelling. He thrives on taking raw concepts and translating them into functional, compelling designs across both digital and print platforms—ensuring every visual element serves a purpose and elevates the brand's presence.",
     determination: "Idris strong desire to be successful in life and achieve excellence in everything he set his mind to. He remains focused, persistent and committed even when faced with challenges",
-    socials: [
-      {
-        icon: FaLinkedin,
-        url: "https://www.linkedin.com/in/idswitz800/",
-      },
-    ],
+    // socials: [
+    //   {
+    //     icon: FaLinkedin,
+    //     url: "https://www.linkedin.com/in/idswitz800/",
+    //   },
+    // ],
   },
 ];
 
@@ -293,7 +291,7 @@ export const operations = [
 export const officeSpaces = [
   { label: "Receptionist Suite", image: space1, span: true },
   { label: "Creative Studio", image: teamspace1, },
-  { label: "Receptionist Suite", image: teamspace2, },
-  { label: "Executive Office", image: space4, },
+  { label: "MadHouse", image: teamspace2, },
+  { label: "Heads Office", image: space4, },
   { label: "Production Workshop", image: office, },
 ];
