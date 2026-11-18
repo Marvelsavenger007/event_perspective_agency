@@ -23,6 +23,7 @@ import adc6 from "../images/portfolio/adc/adc6.jpg";
 import adc7 from "../images/portfolio/adc/adc7.jpg";
 import adc8 from "../images/portfolio/adc/adc8.jpg";
 import adc9 from "../images/portfolio/adc/adc9.jpg";
+import adc_video from "../images/portfolio/adc/adc_video.mp4";
 
 import tbs1 from "../images/portfolio/tbsevent/tbs1.webp";
 import tbs2 from "../images/portfolio/tbsevent/tbs2.webp";
@@ -146,7 +147,7 @@ export const brandDetails = {
       { type: "image", src: adc4,  },
       { type: "image", src: adc5,  },
       { type: "image", src: adc6,  },
-      // { type: "video", src: null,  },
+      { type: "video", src: adc_video,  },
       { type: "image", src: adc7,  },
       { type: "image", src: adc8,  },
       { type: "image", src: adc9,  },

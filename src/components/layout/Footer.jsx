@@ -98,7 +98,7 @@ export default function Footer() {
                 +234 915 264 2452
               </li>
               <li className="text-sm text-navy-500 dark:text-white">
-                info@eventsperspective.com
+                hello@eventsperspective.com 
               </li>
               <li>
                 <a

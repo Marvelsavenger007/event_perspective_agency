@@ -38,7 +38,7 @@ const contactDetails = [
     icon: Phone, label: "Phone", value: "+234 915 264 2452",
   },
   {
-    icon: Mail, label: "Mail", value: "info@eventsperspective.com",
+    icon: Mail, label: "Mail", value: "hello@eventsperspective.com",
   },
   {
     icon: Clock, label: "Business Hours", value: "Mon - Fri: 9:00 AM - 5:00 PM WAT",
