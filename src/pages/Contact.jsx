@@ -7,7 +7,7 @@ const WEB3FORMS_ACCESS_KEY =
   import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || "";
 
 const HCAPTCHA_SITE_KEY =
-  "50b2fe65-b00b-4b9e-ad62-3ba471098be2";
+  import.meta.env.VITE_HCAPTCHA_SITE_KEY || "";
 
 const RATE_LIMIT_MS = 60_000;
 const RATE_LIMIT_STORAGE_KEY = "ep_contact_last_submit";
