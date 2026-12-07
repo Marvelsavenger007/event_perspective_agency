@@ -17,6 +17,7 @@ import space4 from "../images/teamop/space4.png";
 import office from "../images/teamop/office.png";
 import tohrea from "../images/teamop/tohrea.jpeg";
 import akin from "../images/teamop/akin.jpeg";
+import esther from "../images/teamop/esther.jpeg";
 import grace from "../images/teamop/grace.jpg";
 import { FaLinkedin } from "react-icons/fa6";
 import toyor from "../images/teamop/toyor.jpg";
@@ -211,12 +212,28 @@ export const clientServices = [
     drive: "Driven by the commitment to understand client needs, deliver exceptional service, and build relationships that create lasting value.",
     zeal: "Passionate about creating positive client es through effective communication, collaboration, and a genuine commitment to meeting client expectations.",
     determination: "Determined to ensure every client interaction is handled with professionalism, attention to detail, and a solutions-focused approach from engagement to delivery.",
-    // socials: [
-    //   {
-    //     icon: FaLinkedin,
-    //     url: "https://www.linkedin.com/in/toyosi-odutola-2ba999284",
-    //   },
-    // ],
+    socials: [
+      {
+        icon: FaLinkedin,
+        url: "https://www.linkedin.com/in/toyosi-odutola-2ba999284",
+      },
+    ],
+  },
+  {
+    id: "tm-1",
+    name: "Esther Irede Bolarinwa",
+    role: "Client Service",
+    image: esther,
+    tagline: "Building lasting client relationships through trust, responsiveness, and excellence.",
+    drive: "The passion to create value, build meaningful relationships and deliver exceptional results.",
+    zeal: "A strong passion for excellence, continuous learning and exceeding expectations.",
+    determination: "To remain focused, proactive and resilient while consistently delivering quality service and achieving organisational goals.",
+    socials: [
+      {
+        icon: FaLinkedin,
+        url: "https://www.linkedin.com/in/toyosi-odutola-2ba999284",
+      },
+    ],
   },
 ];
 

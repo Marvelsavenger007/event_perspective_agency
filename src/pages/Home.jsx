@@ -18,46 +18,46 @@ import epa from "../images/epabackground1.jpeg";
 import OptimizedImage from "../components/OptimizedImage";
 
 const stats = [
-  { num: "100+", label: "Events Executed" },
-  { num: "40+", label: "Brand Partners" },
+  { num: "50+", label: "Events Executed" },
+  { num: "35+", label: "Brand Partners" },
   { num: "12", label: "Industry Awards" },
 ];
 
 const services = [
   {
     title: "Brand Activations",
-    desc: "We design immersive environments that put your brand at the centre of conversation, creating real emotional connections with your audience.",
+    desc: "We Design Immersive Environments That Put Your Brand At The Centre Of Conversation, Creating Real Emotional Connections With Your Audience.",
   },
   {
     title: "Corporate Celebrations",
-    desc: "Milestones deserve more than a venue. We create tailored celebrations that reflect your organisation's culture and ambitions.",
+    desc: "Milestones Deserve More Than A Venue. We Create Tailored Celebrations That Reflect Your Organisation's Culture And Ambitions.",
   },
   {
     title: "Experiential Marketing",
-    desc: "We connect brands with consumers through memorable, interactive experiences that inspire genuine engagement and long-term loyalty.",
+    desc: "We Connect Brands With Consumers Through Memorable, Interactive Experiences That Inspire Genuine Engagement And Long-Term Loyalty.",
   },
 ];
 
 const processSteps = [
   {
     title: "Discovery",
-    desc: "Deep-dive into your brand, audience, and objectives to define the experience strategy.",
+    desc: "Deep-Dive Into Your Brand, Audience, And Objectives To Define The Experience Strategy.",
   },
   {
     title: "Creative Design",
-    desc: "Concept development, mood boarding, spatial design, and storytelling architecture.",
+    desc: "Concept Development, Mood Boarding, Spatial Design, And Storytelling Architecture.",
   },
   {
     title: "Production",
-    desc: "Meticulous build, logistics coordination, vendor management, and rehearsal direction.",
+    desc: "Meticulous Build, logistics coordination, vendor management, and rehearsal direction.",
   },
   {
     title: "Execution",
-    desc: "Flawless on-site management with dedicated teams and real-time contingency protocols.",
+    desc: "Flawless On-Site Management With Dedicated Teams And Real-Time Contingency Protocols.",
   },
   {
     title: "Measurement",
-    desc: "Post-event analytics, sentiment reports, and ROI documentation for every activation.",
+    desc: "Post-event analytics, Sentiment Reports, And ROI Documentation For Every Activation.",
   },
 ];
 
@@ -66,9 +66,9 @@ const processSteps = [
 const marqueeClients = [  castlelite, flyingfish, samsung, dano, gbfoods, trophy, mrchef, honeywell, hero, goldenpenny, lushhair, ekulogroup, smirnoff];
 
 const features = [
-  "Pan-Nigerian execution capability across the country",
-  "In-house creative, production, and logistics teams",
-  "Data-driven measurement on every activation",
+  "Pan-Nigerian Execution Capability Across The Country",
+  "In-House Creative, Production, And Logistics Teams",
+  "Data-Driven Measurement On Every Activation",
 ];
 
 export default function Home() {
@@ -196,7 +196,7 @@ export default function Home() {
       <section className="py-24 px-6 md:px-12 bg-surface-secondary dark:bg-navy-800">
         <div className="max-w-7xl mx-auto">
           <div className="eyebrow">What We Do</div>
-          <h2 className="section-title mb-14">Every Touchpoint, Perfected</h2>
+          <h2 className="section-title mb-14">Every Touchpoint, Perfected!</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-px bg-surface-border dark:bg-dark-border">
             {services.map((s) => (
               <div

@@ -76,8 +76,8 @@ export default function Services() {
   return (
     <>
       <PageHero
-        eyebrow="Our Core Capabilities"
-        title="Crafting Excellence"
+        eyebrow="Our Core Capabilities,"
+        title="Crafting Excellence."
         titleEm={
           <>
             <br />

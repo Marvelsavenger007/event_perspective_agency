@@ -31,13 +31,13 @@ export default function Events() {
               <OptimizedImage src={s2s} className="w-full h-full object-cover" loading="lazy" decoding="async" alt="Snap To Stardom" />
             </div>
             <div className="p-10 md:p-14 bg-gray-50 dark:bg-dark-card flex flex-col justify-center">
-              <div className="flex flex-wrap gap-5 mb-6">
+              {/* <div className="flex flex-wrap gap-5 mb-6">
                 {[featuredEvent.date, featuredEvent.location, featuredEvent.guests].map((m, i) => (
                   <span key={i} className="text-[0.7rem] tracking-[0.12em] uppercase text-[#4a74b3] font-semibold">
                     {["📅", "📍", "👥"][i]} {m}
                   </span>
                 ))}
-              </div>
+              </div> */}
               <h2 className="font-display text-2xl md:text-3xl font-bold text-navy-900 dark:text-white mb-5 leading-snug">
                 {featuredEvent.title}
               </h2>

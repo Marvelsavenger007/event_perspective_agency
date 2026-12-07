@@ -34,9 +34,8 @@ export default function Footer() {
               </span>
             </NavLink>
             <p className="text-sm text-navy-500 dark:text-white leading-relaxed mt-4 max-w-xs">
-              Nigeria's premier experiential marketing agency. We create moments
-              that move people and shift markets — one extraordinary event at a
-              time.
+              Nigeria's Premier Experiential Marketing Agency. We Create Moments
+              That Move People And Shift Markets — One Extraordinary Event At A Time.
             </p>
             <div className="flex gap-3 mt-7">
               <div className="flex gap-6 text-navy-900 dark:text-white">
@@ -92,13 +91,13 @@ export default function Footer() {
             </h4>
             <ul className="space-y-3">
               <li className="text-sm text-navy-500 dark:text-white">
-                1, Asenuga Street, Ikeja
+                1, Asenuga Street, Ikeja.
               </li>
               <li className="text-sm text-navy-500 dark:text-white">
                 +234 915 264 2452
               </li>
               <li className="text-sm text-navy-500 dark:text-white">
-                hello@eventsperspective.com 
+                info.eventsperspective@gmail.com 
               </li>
               <li>
                 <a
