@@ -247,12 +247,12 @@ export const operations = [
     drive: "Bayo manages all technical infrastructure across events. He trained in London and returned to Nigeria with a mission to raise technical standards in Nigerian events.",
     zeal: "He built the agency's in-house broadcast studio and has trained 6 junior engineers who now lead technical delivery on independent events.",
     determination: "Bayo once reconfigured an entire AV rig during a 30-minute interval to adapt to an unexpected venue change — completing the event flawlessly.",
-    // socials: [
-    //   {
-    //     icon: FaLinkedin,
-    //     url: "https://www.linkedin.com/in/kanbi-owolabi-447a3846/",
-    //   },
-    // ],
+    socials: [
+      {
+        icon: FaLinkedin,
+        url: "https://www.linkedin.com/in/ojedele-adebayo-726a82420/",
+      },
+    ],
   },
   {
     id: "tm-2",
